@@ -1,0 +1,55 @@
+[
+  {
+    "id": "1",
+    "nombre": "Carlos Administrador",
+    "email": "admin@colegio.edu",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "rol": "admin",
+    "activo": true,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "nombre": "María González",
+    "email": "profesor@colegio.edu",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "rol": "profesor",
+    "grado": "10°",
+    "materia": "Matemáticas",
+    "activo": true,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "nombre": "Juan Pérez",
+    "email": "estudiante@colegio.edu",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "rol": "estudiante",
+    "grado": "10°",
+    "codigo": "2024-001",
+    "activo": true,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "nombre": "Ana López",
+    "email": "ana@colegio.edu",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "rol": "estudiante",
+    "grado": "9°",
+    "codigo": "2024-002",
+    "activo": true,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "nombre": "Roberto Díaz",
+    "email": "rdiaz@colegio.edu",
+    "password": "$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy",
+    "rol": "profesor",
+    "grado": "9°",
+    "materia": "Español",
+    "activo": true,
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  }
+]
